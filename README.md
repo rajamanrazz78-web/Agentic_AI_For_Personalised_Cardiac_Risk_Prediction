@@ -89,3 +89,12 @@ So, before presenting it as a completed Agentic AI project, you'll need to add t
 Also, the neural network's risk levels and cardiac categories are synthetically derived using heuristic formulas. The reported accuracy is therefore performance against simulated labels, not proof of real-world clinical accuracy.
 
 My recommendation: Keep this notebook as the core prediction engine, then build the Agentic AI layer on top of it. That will make the project title and implementation match.
+
+## Author
+
+**Created by Raj Aman**
+
+Feel free to use this project for learning and educational purposes.
+Please use it responsibly and ethically.
+
+If you find this project useful, don't forget to give it a ⭐ on GitHub!
