@@ -1,4 +1,4 @@
-# Copy-of-Agentic_AI_For_Personalised_Cardiac_Risk_Prediction
+# Agentic_AI_For_Personalised_Cardiac_Risk_Prediction
 
 Agentic AI for Personalized Cardiac Risk Prediction Using Wearable Data and Medical History
 (35,000 synthetic user records) (Machine Learning + Deep Learning)
